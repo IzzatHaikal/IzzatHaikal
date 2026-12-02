@@ -51,10 +51,10 @@ Since I like listening to music, it might be interesting to share my top tracks 
 |No.|      Song       |
 |:-:|:---------------:|
 | 1 | <p align="center"><img id="shortImg_1" src="https://i.scdn.co/image/ab67616d00004851edf5b257be1d6593e81bb45f" width="64" height="64"><br/><b id="shortTitle_1">Ditto</b><br/><i id="shortArtist_1">NewJeans</i></p> |
-| 2 | <p align="center"><img id="shortImg_2" src="https://i.scdn.co/image/ab67616d000048513d98a0ae7c78a3a9babaf8af" width="64" height="64"><br/><b id="shortTitle_2">Super Shy</b><br/><i id="shortArtist_2">NewJeans</i></p> |
-| 3 | <p align="center"><img id="shortImg_3" src="https://i.scdn.co/image/ab67616d00004851d70036292d54f29e8b68ec01" width="64" height="64"><br/><b id="shortTitle_3">OMG</b><br/><i id="shortArtist_3">NewJeans</i></p> |
-| 4 | <p align="center"><img id="shortImg_4" src="https://i.scdn.co/image/ab67616d000048513d98a0ae7c78a3a9babaf8af" width="64" height="64"><br/><b id="shortTitle_4">New Jeans</b><br/><i id="shortArtist_4">NewJeans</i></p> |
-| 5 | <p align="center"><img id="shortImg_5" src="https://i.scdn.co/image/ab67616d000048519d28fd01859073a3ae6ea209" width="64" height="64"><br/><b id="shortTitle_5">Hype Boy</b><br/><i id="shortArtist_5">NewJeans</i></p> |
+| 2 | <p align="center"><img id="shortImg_2" src="https://i.scdn.co/image/ab67616d000048519d28fd01859073a3ae6ea209" width="64" height="64"><br/><b id="shortTitle_2">Hype Boy</b><br/><i id="shortArtist_2">NewJeans</i></p> |
+| 3 | <p align="center"><img id="shortImg_3" src="https://i.scdn.co/image/ab67616d000048513d98a0ae7c78a3a9babaf8af" width="64" height="64"><br/><b id="shortTitle_3">Super Shy</b><br/><i id="shortArtist_3">NewJeans</i></p> |
+| 4 | <p align="center"><img id="shortImg_4" src="https://i.scdn.co/image/ab67616d00004851d70036292d54f29e8b68ec01" width="64" height="64"><br/><b id="shortTitle_4">OMG</b><br/><i id="shortArtist_4">NewJeans</i></p> |
+| 5 | <p align="center"><img id="shortImg_5" src="https://i.scdn.co/image/ab67616d000048513d98a0ae7c78a3a9babaf8af" width="64" height="64"><br/><b id="shortTitle_5">New Jeans</b><br/><i id="shortArtist_5">NewJeans</i></p> |
 
 </td><td>
 
@@ -64,7 +64,7 @@ Since I like listening to music, it might be interesting to share my top tracks 
 | 2 | <p align="center"><img id="mediumImg_2" src="https://i.scdn.co/image/ab67616d00004851d5c717a748b40b026290622f" width="64" height="64"><br/><b id="mediumTitle_2">Hips Dont Lie - Spotify Anniversary Version</b><br/><i id="mediumArtist_2">Shakira</i></p> |
 | 3 | <p align="center"><img id="mediumImg_3" src="https://i.scdn.co/image/ab67616d000048514aa538a481e67131c214135a" width="64" height="64"><br/><b id="mediumTitle_3">Levitating (feat. DaBaby)</b><br/><i id="mediumArtist_3">Dua Lipa</i></p> |
 | 4 | <p align="center"><img id="mediumImg_4" src="https://i.scdn.co/image/ab67616d000048513eb8dc748f7efb1470f74395" width="64" height="64"><br/><b id="mediumTitle_4">Risk It All</b><br/><i id="mediumArtist_4">Bruno Mars</i></p> |
-| 5 | <p align="center"><img id="mediumImg_5" src="https://i.scdn.co/image/ab67616d000048514718e2b124f79258be7bc452" width="64" height="64"><br/><b id="mediumTitle_5">Starboy</b><br/><i id="mediumArtist_5">The Weeknd</i></p> |
+| 5 | <p align="center"><img id="mediumImg_5" src="https://i.scdn.co/image/ab67616d00004851edf5b257be1d6593e81bb45f" width="64" height="64"><br/><b id="mediumTitle_5">Ditto</b><br/><i id="mediumArtist_5">NewJeans</i></p> |
 
 </td><td>
 

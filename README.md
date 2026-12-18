@@ -62,8 +62,8 @@ Since I like listening to music, it might be interesting to share my top tracks 
 |:-:|:---------------:|
 | 1 | <p align="center"><img id="mediumImg_1" src="https://i.scdn.co/image/ab67616d00004851b5097b81179824803664aaaf" width="64" height="64"><br/><b id="mediumTitle_1">Save Your Tears (Remix) (with Ariana Grande) - Bonus Track</b><br/><i id="mediumArtist_1">The Weeknd</i></p> |
 | 2 | <p align="center"><img id="mediumImg_2" src="https://i.scdn.co/image/ab67616d00004851d5c717a748b40b026290622f" width="64" height="64"><br/><b id="mediumTitle_2">Hips Dont Lie - Spotify Anniversary Version</b><br/><i id="mediumArtist_2">Shakira</i></p> |
-| 3 | <p align="center"><img id="mediumImg_3" src="https://i.scdn.co/image/ab67616d000048514aa538a481e67131c214135a" width="64" height="64"><br/><b id="mediumTitle_3">Levitating (feat. DaBaby)</b><br/><i id="mediumArtist_3">Dua Lipa</i></p> |
-| 4 | <p align="center"><img id="mediumImg_4" src="https://i.scdn.co/image/ab67616d000048512d564195ed3dd7b70d64862c" width="64" height="64"><br/><b id="mediumTitle_4">No Lie</b><br/><i id="mediumArtist_4">Sean Paul</i></p> |
+| 3 | <p align="center"><img id="mediumImg_3" src="https://i.scdn.co/image/ab67616d000048512d564195ed3dd7b70d64862c" width="64" height="64"><br/><b id="mediumTitle_3">No Lie</b><br/><i id="mediumArtist_3">Sean Paul</i></p> |
+| 4 | <p align="center"><img id="mediumImg_4" src="https://i.scdn.co/image/ab67616d000048514aa538a481e67131c214135a" width="64" height="64"><br/><b id="mediumTitle_4">Levitating (feat. DaBaby)</b><br/><i id="mediumArtist_4">Dua Lipa</i></p> |
 | 5 | <p align="center"><img id="mediumImg_5" src="https://i.scdn.co/image/ab67616d00004851edf5b257be1d6593e81bb45f" width="64" height="64"><br/><b id="mediumTitle_5">Ditto</b><br/><i id="mediumArtist_5">NewJeans</i></p> |
 
 </td><td>

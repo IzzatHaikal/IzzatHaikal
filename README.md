@@ -64,7 +64,7 @@ Since I like listening to music, it might be interesting to share my top tracks 
 | 2 | <p align="center"><img id="mediumImg_2" src="https://i.scdn.co/image/ab67616d00004851b5097b81179824803664aaaf" width="64" height="64"><br/><b id="mediumTitle_2">Save Your Tears (Remix) (with Ariana Grande) - Bonus Track</b><br/><i id="mediumArtist_2">The Weeknd</i></p> |
 | 3 | <p align="center"><img id="mediumImg_3" src="https://i.scdn.co/image/ab67616d00004851d5c717a748b40b026290622f" width="64" height="64"><br/><b id="mediumTitle_3">Hips Dont Lie - Spotify Anniversary Version</b><br/><i id="mediumArtist_3">Shakira</i></p> |
 | 4 | <p align="center"><img id="mediumImg_4" src="https://i.scdn.co/image/ab67616d000048514aa538a481e67131c214135a" width="64" height="64"><br/><b id="mediumTitle_4">Levitating (feat. DaBaby)</b><br/><i id="mediumArtist_4">Dua Lipa</i></p> |
-| 5 | <p align="center"><img id="mediumImg_5" src="https://i.scdn.co/image/ab67616d00004851edf5b257be1d6593e81bb45f" width="64" height="64"><br/><b id="mediumTitle_5">Ditto</b><br/><i id="mediumArtist_5">NewJeans</i></p> |
+| 5 | <p align="center"><img id="mediumImg_5" src="https://i.scdn.co/image/ab67616d00004851b4d59e6fa7e5e7cbc57ac33a" width="64" height="64"><br/><b id="mediumTitle_5">STAY (with Justin Bieber)</b><br/><i id="mediumArtist_5">The Kid LAROI</i></p> |
 
 </td><td>
 

@@ -52,9 +52,9 @@ Since I like listening to music, it might be interesting to share my top tracks 
 |:-:|:---------------:|
 | 1 | <p align="center"><img id="shortImg_1" src="https://i.scdn.co/image/ab67616d000048512d564195ed3dd7b70d64862c" width="64" height="64"><br/><b id="shortTitle_1">No Lie</b><br/><i id="shortArtist_1">Sean Paul</i></p> |
 | 2 | <p align="center"><img id="shortImg_2" src="https://i.scdn.co/image/ab67616d00004851b4d59e6fa7e5e7cbc57ac33a" width="64" height="64"><br/><b id="shortTitle_2">STAY (with Justin Bieber)</b><br/><i id="shortArtist_2">The Kid LAROI</i></p> |
-| 3 | <p align="center"><img id="shortImg_3" src="https://i.scdn.co/image/ab67616d00004851edf5b257be1d6593e81bb45f" width="64" height="64"><br/><b id="shortTitle_3">Ditto</b><br/><i id="shortArtist_3">NewJeans</i></p> |
-| 4 | <p align="center"><img id="shortImg_4" src="https://i.scdn.co/image/ab67616d00004851dfed999f959177dfc4f33cdc" width="64" height="64"><br/><b id="shortTitle_4">Apocalypse</b><br/><i id="shortArtist_4">Cigarettes After Sex</i></p> |
-| 5 | <p align="center"><img id="shortImg_5" src="https://i.scdn.co/image/ab67616d000048519d28fd01859073a3ae6ea209" width="64" height="64"><br/><b id="shortTitle_5">Hype Boy</b><br/><i id="shortArtist_5">NewJeans</i></p> |
+| 3 | <p align="center"><img id="shortImg_3" src="https://i.scdn.co/image/ab67616d00004851dfed999f959177dfc4f33cdc" width="64" height="64"><br/><b id="shortTitle_3">Apocalypse</b><br/><i id="shortArtist_3">Cigarettes After Sex</i></p> |
+| 4 | <p align="center"><img id="shortImg_4" src="https://i.scdn.co/image/ab67616d0000485162407726ee053c7d89aeff9a" width="64" height="64"><br/><b id="shortTitle_4">I Dont Care</b><br/><i id="shortArtist_4">Ed Sheeran</i></p> |
+| 5 | <p align="center"><img id="shortImg_5" src="https://i.scdn.co/image/ab67616d000048514aa538a481e67131c214135a" width="64" height="64"><br/><b id="shortTitle_5">Levitating (feat. DaBaby)</b><br/><i id="shortArtist_5">Dua Lipa</i></p> |
 
 </td><td>
 
